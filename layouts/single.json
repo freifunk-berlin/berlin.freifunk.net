@@ -25,16 +25,38 @@
     "name": "Freifunk Berlin",
     "nodeMaps": [
       {
-        "interval": "daily",
+        "interval": "15min",
         "mapType": "geographical",
         "technicalType": "openwifimap",
         "url": "https://openwifimap.net"
       },
       {
-        "interval": "daily",
+        "interval": "15min",
         "mapType": "geographical",
         "technicalType": "meshviewer",
         "url": "https://map.berlin.freifunk.net"
+      }
+    ],
+    "services": [
+      {
+        "externalUri":	"https://map.berlin.freifunk.net/",
+        "serviceDescription":	"Karte aller Freifunk-Knoten",
+        "serviceName":	"Knotenkarte"
+      },
+      {
+        "externalUri":	"https://monitor.berlin.freifunk.net/",
+        "serviceDescription":	"Grafana-Dashboards zu Knoten, Clients und Traffic",
+        "serviceName":	"Statistiken"
+      },
+      {
+        "externalUri":	"https://selector.berlin.freifunk.net/",
+        "serviceDescription":	"Selector for Freifunk Berlins Firmware",
+        "serviceName":	"Firmware"
+      },
+      {
+        "externalUri":	"https://mirror.berlin.freifunk.net/",
+        "serviceDescription":	"Mirror for OpenWRT and more",
+        "serviceName":	"Mirror"
       }
     ],
     "feeds": [
